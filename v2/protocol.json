@@ -1,0 +1,12 @@
+{
+  "design": "Retrospective forward nested validation; the month was already inspected in prior research. No prospective unseen-data claim.",
+  "development": {"train_end":"2023-10-17","validation_start":"2023-10-18","validation_end":"2023-10-24"},
+  "outer_folds": [
+    {"inner_train_end":"2023-10-07","inner_validation_start":"2023-10-08","train_end":"2023-10-10","test_start":"2023-10-11","test_end":"2023-10-17"},
+    {"inner_train_end":"2023-10-14","inner_validation_start":"2023-10-15","train_end":"2023-10-17","test_start":"2023-10-18","test_end":"2023-10-24"},
+    {"inner_train_end":"2023-10-21","inner_validation_start":"2023-10-22","train_end":"2023-10-24","test_start":"2023-10-25","test_end":"2023-10-31"}
+  ],
+  "target": "Pooled MAPE <10%, without target leakage or test-based event removal",
+  "labels_allowed_only_during_fitting": ["gross_weight_t"],
+  "excluded_predictors": ["plate","band","axle1_t","axle2_t","axle3_t","axle4_t","axle5_t","axle6_t","axle_sum_t","sum_minus_gross","ts","date"]
+}
