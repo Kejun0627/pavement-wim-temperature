@@ -60,7 +60,8 @@ def main():
             assert set(inner['train_groups']).isdisjoint(inner['heldout_groups'])
             assert set(inner['train_groups'] + inner['heldout_groups']).isdisjoint(fold['heldout_groups'])
     result = {
-        'scope': 'Only days 1-21; no mass prediction model or accuracy score is fitted.',
+        'scope': 'Property checks on the specified training history.',
+        'training_end': args.train_end,
         'n': len(d), 'n_days': len(np.unique(g)), 'fit_transform_seconds': elapsed,
         'heldout_fold_label_perturbation_max_abs_error': own_label_error,
         'anchor_log_gain_max_abs_error': anchor_error,
